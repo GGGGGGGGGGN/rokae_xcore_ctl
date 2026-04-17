@@ -1,0 +1,11 @@
+cmake-build-*/
+.vs*/
+.idea/
+out/
+build/
+*.csv
+*.npz
+
+lib/Windows/
+lib/Linux/
+results/
